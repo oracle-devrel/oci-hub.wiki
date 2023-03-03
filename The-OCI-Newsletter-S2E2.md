@@ -37,7 +37,7 @@ Your beloved first and only autonomous operating environment, which runs on Orac
 [Go directly to the images](https://docs.cloud.oracle.com/iaas/Content/Compute/References/images.htm)
 
 ## 3. Autonomous Recovery Service
-... or Oracle Database Zero Data Loss Autonomous Recovery Service. This new fully managed Oracle Cloud Infrastructure (OCI) service is based on the on-premises [Zero Data Loss Recovery Appliance](https://oracle.com/ZDLRA) technology and delivers protection capabilities for Oracle Database services running on OCI.
+Or Oracle Database Zero Data Loss Autonomous Recovery Service. This new fully managed Oracle Cloud Infrastructure (OCI) service is based on the on-premises [Zero Data Loss Recovery Appliance](https://oracle.com/ZDLRA) technology and delivers protection capabilities for Oracle Database services running on OCI.
 
 See it in action here : https://www.youtube.com/watch?v=UWpeJzBer-M
 
