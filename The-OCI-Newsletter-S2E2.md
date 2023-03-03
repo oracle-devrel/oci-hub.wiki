@@ -1,19 +1,19 @@
 <a href = "https://youtu.be/SydSrTM1IHI">
-<img width="1000" src="https://user-images.githubusercontent.com/507743/222685027-7a75bc13-4ac6-42da-ab56-b999633a25ec.png">
+<img width="1000" src="https://user-images.githubusercontent.com/507743/222715095-d99f15a7-f38f-47a6-9827-6fa9951123e7.png">
 </a>
 
 Now let's dive into the details.
 
 
-# 1. This month's topic is security 
+# 1. Highlight of the Month is **Security** 
 We have a step-by-step guide on how to enable MFA (Multi-Factor Authentication) and also a webinar recording about the top security misconfigurations organizations should avoid when using cloud services and follow the Oracle Cloud Infrastructure Security Best practices!
 
 <a href = "http://www.youtube.com/watch?v=eSDBlzGYYjo">
-<img width="500" src="https://user-images.githubusercontent.com/507743/221856175-3dc8af29-9180-4173-9e88-9b08f3aeb8e3.png">
+<img width="500" src="https://user-images.githubusercontent.com/507743/222716104-ce27c79a-136c-437d-a610-6dc923c81398.png">
 </a>
 
 <a href = "https://www.youtube.com/watch?v=ZB87VUcK6Tg">
-<img width="500" src="https://user-images.githubusercontent.com/507743/222688460-d8a52867-fe47-42ec-b9f2-19ef2443f17f.png">
+<img width="500" src="https://user-images.githubusercontent.com/507743/222715716-a8b8f953-1a26-4f27-82fc-fd250e19fba1.png">
 </a>
 
 ### Also, new features for Anomaly Detection
