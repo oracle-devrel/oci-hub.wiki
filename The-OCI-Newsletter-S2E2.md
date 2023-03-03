@@ -61,6 +61,8 @@ We recommend planning and implementing any required Big Data Service CDH cluster
 
 More details here: [https://docs.oracle.com/en-us/iaas/Content/servicechanges.htm](https://docs.oracle.com/en-us/iaas/Content/servicechanges.htm)
 
+____
+
 ### 8. MySQL Database Service Support for MySQL Version 8.0.32
 https://blogs.oracle.com/mysql/post/announcing-mysql-server-8032
 
