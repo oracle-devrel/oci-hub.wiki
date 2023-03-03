@@ -36,32 +36,30 @@ Your beloved first and only autonomous operating environment, which runs on Orac
 
 [Go directly to the images](https://docs.cloud.oracle.com/iaas/Content/Compute/References/images.htm)
 
+## 3. Autonomous Recovery Service
+... or Oracle Database Zero Data Loss Autonomous Recovery Service. This new fully managed Oracle Cloud Infrastructure (OCI) service is based on the on-premises [Zero Data Loss Recovery Appliance](https://oracle.com/ZDLRA) technology and delivers protection capabilities for Oracle Database services running on OCI.
 
-## 3. GraalVM Native Image to be included out-of-the-box
+See it in action here : https://www.youtube.com/watch?v=UWpeJzBer-M
+
+## 4. GraalVM Native Image to be included out-of-the-box
 Now, the native-image component is included in the GraalVM JDK, and thus, it no longer needs to be installed via 'gu install native-image'.
 
 [https://github.com/oracle/graal/pull/5995](https://github.com/oracle/graal/pull/5995)
 
-## 4. APM now supports OpenTelemetry native protocol
+## 5. APM now supports OpenTelemetry native protocol
 You can now configure OpenTelemetry data sources to upload trace and metric data using the native OpenTelemetry protocol (OTLP) directly to APM.
  
 [Configure OpenTelemetry Data Sources](https://docs.oracle.com/iaas/application-performance-monitoring/doc/configure-open-source-tracing-systems.html#APMGN-GUID-4D941163-F357-4839-8B06-688876D4C61F)
 
-## 5. Visual Builder Studio now available in Gen2 OCI
+## 6. Visual Builder Studio now available in Gen2 OCI
 Oracle Visual Builder Studio (VB Studio) is a robust application development platform that helps your team collaboratively develop, test, deploy, and maintain the lifecycle of all your applications. And it's now available on OCI gen2.
 
 [https://docs.oracle.com/en-us/iaas/releasenotes/changes/144265b4-da13-46bf-8f5b-4e79332671dc/](https://docs.oracle.com/en-us/iaas/releasenotes/changes/144265b4-da13-46bf-8f5b-4e79332671dc/)
-
-## 6. Autonomous Recovery Service
-... or Oracle Database Zero Data Loss Autonomous Recovery Service. This new fully managed Oracle Cloud Infrastructure (OCI) service is based on the on-premises [Zero Data Loss Recovery Appliance](https://oracle.com/ZDLRA) technology and delivers protection capabilities for Oracle Database services running on OCI.
-
-See it in action here : https://www.youtube.com/watch?v=UWpeJzBer-M
 
 ## 7. Oracle ends agreement with Cloudera for Big Data Service
 We recommend planning and implementing any required Big Data Service CDH cluster expansions before January 31, 2023. For customers who want to avoid this expansion constraint after that date, we recommend migrating to [Big Data Service ODH](https://docs.oracle.com/iaas/bigdata/home.htm)
 
 More details here: [https://docs.oracle.com/en-us/iaas/Content/servicechanges.htm](https://docs.oracle.com/en-us/iaas/Content/servicechanges.htm)
-
 
 ### 8. MySQL Database Service Support for MySQL Version 8.0.32
 https://blogs.oracle.com/mysql/post/announcing-mysql-server-8032
