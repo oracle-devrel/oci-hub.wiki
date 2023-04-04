@@ -81,4 +81,22 @@ Container Engine for Kubernetes now supports the following additional GPU shapes
 - VM.GPU.GU1.2
 
 For more information, see [GPU shapes supported by Container Engine for Kubernetes](https://docs.oracle.com/iaas/Content/ContEng/Tasks/contengrunninggpunodes.htm#contengrunninggpunodes_topic-supportedgpushapes).
-D
+
+
+## 6. Other announcements
+
+### DevOps now supports validating external connection
+DevOps now includes the ability to validate connections to external code repositories to ensure that personal access tokens are active. This new feature will help users ensure that their DevOps pipeline is working correctly, and that their code is being accessed securely. 
+
+Read more about this new feature [here](https://docs.oracle.com/en-us/iaas/Content/devops/using/validate_connection.htm)
+
+### Independently manage instances in a cluster network by using compute clusters
+A new type of cluster network called a compute cluster is now available in Oracle Cloud Infrastructure. Compute clusters allow users to independently manage instances in a cluster network, providing greater flexibility and control over infrastructure. 
+A compute cluster is an empty remote direct memory access (RDMA) network group. After the RDMA group is created, you can add instances to the group, or delete instances from the group. 
+
+Learn more about compute clusters and how to use them [here ](https://docs.oracle.com/iaas/Content/Compute/Tasks/compute-clusters.htm) and [here](https://docs.oracle.com/iaas/Content/Compute/Concepts/cluster-networks.htm).
+
+### New Release for Data Integration
+Oracle Cloud Infrastructure Data Integration has received a new release, featuring several new capabilities.  The new release includes several new features, such as copying a project and its design artifacts within a workspace or from one workspace to another, creating an application from a pre-built template, enabling public logging, saving a copy of the integration task, and using higher-order functions with data flow operators. The update also includes bug fixes related to issues with JSON output, parameterized request body, and downstream SQL task run failure.
+
+Learn more about the new features in [Data Integration](https://docs.oracle.com/iaas/data-integration/home.htm).
