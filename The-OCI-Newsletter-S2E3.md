@@ -1,6 +1,4 @@
-# The OCI Newsletter S2E3
-
-### Welcome to a new edition of the OCI Newsletter. 
+## Welcome to a new edition of the OCI Newsletter. 
 
 In this release, we'll be checking out some new additions to Cloud Native services like Container Engine for Kubernetes and OCI Functions, as well as the biggest news from the month of March.
 
