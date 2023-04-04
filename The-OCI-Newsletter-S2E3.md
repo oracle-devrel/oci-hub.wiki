@@ -1,11 +1,9 @@
-## Welcome to a new edition of the OCI Newsletter. 
-
-In this release, we'll be checking out some new additions to Cloud Native services like Container Engine for Kubernetes and OCI Functions, as well as the biggest news from the month of March.
+ In this release, we'll be checking out some new additions to Cloud Native services like Container Engine for Kubernetes and OCI Functions, as well as the biggest news from the month of March.
 
 
 [![The Latest and Greatest in OCI - Episode 2, March 2023](https://i.postimg.cc/xCBSTB30/Screenshot-2023-04-04-at-11-29-32.png)](https://youtu.be/VT7MI6SDx2c)
 
-### **Let's get started!**
+**Let's get started!**
 
 ## 1. NVIDIA Chooses Oracle Cloud Infrastructure for AI Services
 
