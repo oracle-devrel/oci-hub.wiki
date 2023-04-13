@@ -64,10 +64,12 @@ The earlier you start enabling Cloud Guard the quicker the benefit of it shows. 
 6.	Enable Federation for Daily Administration (examples for [Azure AD](https://docs.oracle.com/en-us/iaas/Content/Identity/tutorials/azure_ad/azure_ad_tutorials.htm#tutorials-azure-overview) or [OKTA](https://docs.oracle.com/en-us/iaas/Content/Identity/tutorials/okta/okta_tutorials.htm))
 7.	[Enable Cloud Guard](https://docs.oracle.com/en-us/iaas/cloud-guard/home.htm)
 
-#  Additional Resources
+##  Additional Resources
 
 1.	[Securing Your Tenancy](https://docs.oracle.com/en-us/iaas/Content/Security/Tasks/securing_your_tenancy.htm)
 2.	[Demystifying the Cloud Shared Responsibility Security Model](https://www.oracle.com/a/ocom/docs/cloud/oracle-ctr-2020-shared-responsibility.pdf)
 3.	[Oracle and KPMG Cloud Threat Report 2020](https://www.oracle.com/a/ocom/docs/cloud/oracle-cloud-threat-report-2020.pdf)
 
-1) Diehl, E. (2016). Law 10: Security Is Not a Product, Security Is a Process. In: Ten Laws for Security. Springer, Cham. https://doi.org/10.1007/978-3-319-42641-9_10
+## Author
+
+Olaf Heimburger
