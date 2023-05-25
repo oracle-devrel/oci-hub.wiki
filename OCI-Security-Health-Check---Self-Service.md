@@ -11,8 +11,7 @@ OCI Security Health Check focuses on business-critical workloads running in Orac
 
 OCI Security Health Check focuses on technical configuration settings and security controls, in the OCI tenancy against [CIS Foundations Benchmarks for OCI](https://www.cisecurity.org/benchmark/Oracle_Cloud)
 
-The benchmarks are non-intrusive, assessing the OCI configuration, and will not affect the
- performance of your OCI environment. This exercise will also help you run assessments independently and periodically, create a program and help maintain your security posture. 
+The benchmarks are non-intrusive, assessing the OCI configuration, and will not affect the performance of your OCI environment. This exercise will also help you run assessments independently and periodically, create a program and help maintain your security posture. 
 
 **Note**: To comply with CIS Terms and Conditions, distribution of the CIS Foundations Benchmark documents to our customers is not allowed. Customers are required to [download](https://www.cisecurity.org/benchmark/Oracle_Cloud) the documents themselves.
 
@@ -24,8 +23,9 @@ Health Check report is auto-generated post running the scripts and available to 
 ![Picture 2](https://github.com/oracle-devrel/oci-hub/assets/507743/d9886c36-dbf5-402a-8279-da3806a9cb2c)
 
 ## Next Steps
-As an Oracle OCI customer, you can run the assessment scripts on your own and review the feedback report that is auto generated with recommendations on closing potential gaps
-Requirements and Tools for this assessment
+**As an Oracle OCI customer, you can run the assessment scripts on your own and review the feedback report that is auto generated with recommendations on closing potential gaps.**
+
+Requirements and Tools for this assessment:
 1.	Customer has Administrator access to OCI tenancy
 2.	[OCI Cloud Shell](https://docs.oracle.com/en-us/iaas/Content/API/Concepts/devcloudshellintro.htm)
 
@@ -41,8 +41,8 @@ $ ./standard.sh
 
 ## Resources
 1.	[Health Check Overview Slides](https://github.com/oracle-devrel/oci-hub/files/11562675/OCI.Security.Health.Check.Overview.-.Standard.v1.2.pdf)
-2.	[Overview Presentation Video](https://otube.oracle.com/media/OCI+Security+Health+Checks+Presentation/1_lj1jsqvu/221043923) -> move to OLL playlist?
-3.	[Health Check Execution Walkthrough](https://otube.oracle.com/media/OCI+Security+Health+Check+Scripts+Walkthrough/1_owm9o9ue/221043923) -> OLL?
+2.	[Overview Presentation Video](https://otube.oracle.com/media/OCI+Security+Health+Checks+Presentation/1_lj1jsqvu/221043923)
+3.	[Health Check Execution Walkthrough](https://otube.oracle.com/media/OCI+Security+Health+Check+Scripts+Walkthrough/1_owm9o9ue/221043923)
 4.	[Health Check Playbook - Step by Step guide](https://oradocs.oracle.com/documents/fileview/D9F0F77FAE50425C04167A4CFC4543DBEE1FBC537219/_OCI_Security_HC_Standard-Playbook_v3.pdf)
 
 
