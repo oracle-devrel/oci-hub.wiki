@@ -30,9 +30,7 @@ Requirements and Tools for this assessment:
 2.	[OCI Cloud Shell](https://docs.oracle.com/en-us/iaas/Content/API/Concepts/devcloudshellintro.htm)
 
 ## Instructions
-1.	Download the script distribution: [Standard Assessment](
-[HC git.docx.zip](https://github.com/oracle-devrel/oci-hub/files/11565130/HC.git.docx.zip)
-) (Version 230320)
+1.	Download the script distribution: [Standard Assessment](https://github.com/oracle-devrel/oci-hub/files/11565130/HC.git.docx.zip) (Version 230320)
 2.	Upload the distribution file to Cloud Shell
 3.	Execute the following:
 ```bash
