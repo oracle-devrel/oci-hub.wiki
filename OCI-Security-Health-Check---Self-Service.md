@@ -41,6 +41,4 @@ $ ./standard.sh
 
 ## Resources
 1.	[Health Check Overview Slides](https://github.com/oracle-devrel/oci-hub/files/11562675/OCI.Security.Health.Check.Overview.-.Standard.v1.2.pdf)
-2.	[Overview Presentation Video](https://otube.oracle.com/media/OCI+Security+Health+Checks+Presentation/1_lj1jsqvu/221043923)
-3.	[Health Check Execution Walkthrough](https://otube.oracle.com/media/OCI+Security+Health+Check+Scripts+Walkthrough/1_owm9o9ue/221043923)
-4.	[Health Check Playbook - Step by Step guide](https://github.com/oracle-devrel/oci-hub/files/11566339/OCI.Security.HC.Standard-Playbook.v3.pdf)
+2.	[Health Check Playbook - Step by Step guide](https://github.com/oracle-devrel/oci-hub/files/11566339/OCI.Security.HC.Standard-Playbook.v3.pdf)
