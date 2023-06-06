@@ -1,4 +1,7 @@
 # OCI Newsletter - June 2023
+
+[![The Latest and Greatest in OCI - Episode 4, June 2023](https://github.com/oracle-devrel/oci-hub/assets/507743/29c9f7f7-c8bf-407c-a666-e64a709a2a09)](https://youtu.be/qseHgZ0eHlY)
+
 ​
 ## **1. yo**
 ​yo is a newly released  open source command-line client for managing OCI compute instances. It makes launching OCI instances as simple as telling your computer “yo, launch an instance”.
