@@ -52,3 +52,12 @@ Speech uses automatic speech recognition (ASR) technology to provide a grammatic
 
 ​
 To learn more please visit: [https://docs.oracle.com/en-us/iaas/Content/speech/using/speech.htm](https://docs.oracle.com/en-us/iaas/Content/speech/using/speech.htm)
+
+# Cool webinars
+
+- **Automating Invoice Handling using OIC and AI Document Understanding Service** - [Register here](https://go.oracle.com/LP=136823?elqCampaignId=453586)
+
+
+- **Interested in attending more Live Cloud Coaching events**, check this out: (https://bit.ly/FreeCloudCoachingEvents)
+
+> Cloud Coaching Sessions are weekly training sessions covering all OCI services based on our customer's votes. For those of you who cannot attend, the sessions are recorded and :film_projector: shared afterward on the follow-up email and on Public Slack Workspace [OracleDevRel](https://join.slack.com/t/oracledevrel/shared_invite/zt-1fhydr6nm-Gpc26o8IyNnMJiiubJSBSQ).
