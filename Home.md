@@ -1,5 +1,6 @@
-## Welcome to your Oracle Cloud Journey!
+https://github.com/oracle-devrel/oci-hub/assets/507743/58793ff8-f66f-4faf-a545-f7bd7554bd3f
 
+## Welcome to your Oracle Cloud Journey!
 Welcome to your Oracle Cloud journey! Allow us to offer you some guidance to help ease you into the OCI experience and make things as smooth and seamless as possible for you.
 
 ### Live Interactive Sessions
