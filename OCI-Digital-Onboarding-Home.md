@@ -17,7 +17,7 @@ If you prefer to learn at your own pace, we have the perfect solution for you: *
 ### OCI-in-5 Library
 In addition to the guided tracks mentioned above, we highly recommend exploring our **OCI-in-5** library, which offers bite-size video tutorials. Whether you're new to Oracle Cloud or need a quick refresher, this library is the perfect place for you! Make sure to bookmark it as the library is regularly updated. [Access the library](https://www.oracle.com/emea/cloud/architecture-center/oci-in-5/)
 
-#### Support Resources
+#### Access support tutorials
 We specifically want to draw your attention to the **Support** tab on the OCI-in-5 library. As you ramp up your environment, you may need a helping hand. Learn how to work effectively with My Oracle Support by reviewing the dedicated page, which includes easy-to-digest 3-5 minute video bits. [Access the support page](https://www.oracle.com/emea/cloud/architecture-center/oci-in-5/#cloud-support)
 
 > Now that we have shared a variety of insights with you, we bid you welcome once more and wish you a fun and productive Oracle Cloud journey! Thank you for choosing Oracle Cloud, and please feel free to contact us if you have any questions at all.
