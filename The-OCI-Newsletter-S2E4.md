@@ -59,3 +59,7 @@ To learn more please visit: [https://docs.oracle.com/en-us/iaas/Content/speech/u
 - **Interested in attending more Live Cloud Coaching events**, check this out: (https://bit.ly/FreeCloudCoachingEvents)
 
 > Cloud Coaching Sessions are weekly training sessions covering all OCI services based on our customer's votes. For those of you who cannot attend, the sessions are recorded and :film_projector: shared afterward on the follow-up email and on Public Slack Workspace [OracleDevRel](https://join.slack.com/t/oracledevrel/shared_invite/zt-1fhydr6nm-Gpc26o8IyNnMJiiubJSBSQ).
+
+<a href="https://trackgit.com">
+<img src="https://us-central1-trackgit-analytics.cloudfunctions.net/token/ping/lje9sua5q4di2kitl4il" alt="trackgit-views" />
+</a>
