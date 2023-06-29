@@ -4,7 +4,7 @@ https://github.com/oracle-devrel/oci-hub/assets/507743/58793ff8-f66f-4faf-a545-f
 Welcome to your Oracle Cloud journey! Allow us to offer you some guidance to help ease you into the OCI experience and make things as smooth and seamless as possible for you.
 
 ### Live Interactive Sessions
-- **OCI Guided Tour**: Join us every Thursday at 11am CET for a hands-on, interactive workshop. This session covers OCI overview, a guided tour of the console, and much more to get you started on your Oracle Cloud journey. [Register here](https://oracle.zoom.us/webinar/register/WN_NTR96wZXQbGrHp0TcU_ycg)
+- **Kick off your Oracle Cloud Journey**: Join us every Thursday at 11am CET for a hands-on, interactive workshop. This session covers OCI overview, a guided tour of the console, and much more to get you started on your Oracle Cloud journey. [Register here](https://go.oracle.com/LP=137300)
 - **Free Weekly Cloud Coaching Clinics**: Attend our technical live demos and hands-on sessions. Visit the [link](https://www.oracle.com/emea/cloud/events/cloud-coaching/?elq_mid=0&cmid=#coaching) for details and schedule.
 
 ### Self-Service Learning Paths
