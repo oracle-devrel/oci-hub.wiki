@@ -1,4 +1,4 @@
-# Welcome to the OCI newsletter for the month of July 2023. 
+[![The Latest and Greatest in OCI - Episode 5, July 2023](https://github.com/oracle-devrel/oci-hub/assets/507743/f93f60e7-52b8-4684-8a01-5797086ddcfa)](https://youtu.be/DA6ZDXd7rTk)
 
 Here are some of the new and exciting big features that we invite you to explore for this month.
 
