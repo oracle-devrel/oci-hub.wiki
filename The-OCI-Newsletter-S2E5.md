@@ -2,9 +2,6 @@
 
 ## [Join our Slack channel](https://cloudcoachingevents.slack.com/archives/C0334M7E8VD) to receive direct advice and guidance from our community.
 
-
-
-
 Here are some of the new and exciting big features that we invite you to explore for this month.
 
 ## **1. Introducing Open in Code Editor: Try out code samples with ease**
@@ -42,3 +39,5 @@ Learn more: https://github.com/oracle-samples/oci-vscode-toolkit
 The OCI MLflow plugin enables OCI users to use OCI resources to manage their machine learning usecase life cycle. This table below provides the mapping between the MLflow features and the OCI resources that are used.
 
 Examples to get you started can be found here: https://github.com/oracle/oci-mlflow
+
+## [![slack-icon](https://github.com/oracle-devrel/oci-hub/assets/507743/d940c3fc-3646-4140-87d8-7e7bae8fe4a3)](https://cloudcoachingevents.slack.com/archives/C0334M7E8VD)
