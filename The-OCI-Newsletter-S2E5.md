@@ -1,7 +1,9 @@
 [![The Latest and Greatest in OCI - Episode 5, July 2023](https://github.com/oracle-devrel/oci-hub/assets/507743/f93f60e7-52b8-4684-8a01-5797086ddcfa)](https://youtu.be/DA6ZDXd7rTk)
 
+## [Join our Slack channel](https://cloudcoachingevents.slack.com/archives/C0334M7E8VD) to receive direct advice and guidance from our community.
 
-[Join our Slack channel](https://cloudcoachingevents.slack.com/archives/C0334M7E8VD) to receive direct advice and guidance from our community.
+
+
 
 Here are some of the new and exciting big features that we invite you to explore for this month.
 
