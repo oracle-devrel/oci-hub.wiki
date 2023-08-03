@@ -1,4 +1,4 @@
-https://raw.githubusercontent.com/oracle-devrel/oci-hub/main/assets/IMG_0991.MOV
+![](https://raw.githubusercontent.com/oracle-devrel/oci-hub/main/assets/IMG_0991.MOV)
 
 Welcome to your special guide to access the FREE labs covering an introduction to 
 Oracle Cloud Infrastructure (OCI) Core Services, including virtual cloud networks 
