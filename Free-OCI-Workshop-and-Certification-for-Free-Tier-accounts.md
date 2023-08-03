@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/oracle-devrel/oci-hub/main/assets/IMG_0991.MOV)
+https://raw.githubusercontent.com/oracle-devrel/oci-hub/main/assets/IMG_0991.MOV
 
 Welcome to your special guide to access the FREE labs covering an introduction to 
 Oracle Cloud Infrastructure (OCI) Core Services, including virtual cloud networks 
@@ -10,15 +10,13 @@ the Oracle Cloud Infrastructure Foundations Certification offered by Oracle.
 
 - The labs featured on this page cover various solutions, skill levels, and 
 categories based on Oracle Cloud Infrastructure (OCI): 
-<https://oracle.github.io/learning-library/oci-library/oci-hol/oci-get-started-core-
-services/workshops/freetier/?lab=intro>
+<https://oracle.github.io/learning-library/oci-library/oci-hol/oci-get-started-core-services/workshops/freetier/?lab=intro>
 
 ### FREE Certification journey
     
 - Attain in-demand skills across OCI, AI, Machine Learning, OCI multicloud, data
 management, applications business processes and earn badges and win 
-prizes for free until August 31st : <https://education.oracle.com/oracle-oci-
-certification#oracle-cloud-infrastructure>
+prizes for free until August 31st : <https://education.oracle.com/oracle-oci-certification#oracle-cloud-infrastructure>
 
 ### Join our Slack Community
 
