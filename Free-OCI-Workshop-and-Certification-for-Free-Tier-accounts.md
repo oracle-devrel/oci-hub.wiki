@@ -8,7 +8,7 @@ Oracle Cloud Infrastructure (OCI) Core Services, including virtual cloud network
 provide some of the foundational skills and knowledge you will need to attempt 
 the Oracle Cloud Infrastructure Foundations Certification offered by Oracle.
 
-### FREE Live lab
+### FREE Live Lab/OCI Workshop
 
 - The labs featured on this page cover various solutions, skill levels, and 
 categories based on Oracle Cloud Infrastructure (OCI): 
@@ -22,10 +22,9 @@ prizes for free until August 31st : <https://education.oracle.com/oracle-oci-cer
 
 ### Join our Slack Community
 
-- Join the dedicated Slack channel to be part of the conversation and raise your
+Join the dedicated Slack channel to be part of the conversation and raise your
 questions to our Experts. 
 
-    1. Access the Slack Cloud Coaching Events Workspace following this link: 
-<https://bit.ly/SlackCloudCoachingEvents>
-    2. Search the dedicated Channel `#kick-off-your-cloud-account`
-    3. Be engaged with the Community
+1. Access the Slack Cloud Coaching Events Workspace following this link: <https://bit.ly/SlackCloudCoachingEvents>
+2. Search the dedicated Channel `#kick-off-your-cloud-account`
+3. Be engaged with the Community
