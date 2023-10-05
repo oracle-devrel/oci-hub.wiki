@@ -2,7 +2,7 @@ Welcome to your special guide regarding Multifactor Authentication. We have crea
 
 Oracle ensures security of cloud infrastructure and operations, such as cloud operator access controls and infrastructure security patching. You’re responsible for configuring your cloud resources securely. 
 
-<https://docs.oracle.com/en/solutions/oci-security-checklist/index.html#GUID-14892948-A1DB-489C-B5CA-421E04853DE7>
+[Oracle Security Infrastructure, Shared Security Model](https://docs.oracle.com/en/solutions/oci-security-checklist/index.html#GUID-14892948-A1DB-489C-B5CA-421E04853DE7)
 
 Please note: 
 
