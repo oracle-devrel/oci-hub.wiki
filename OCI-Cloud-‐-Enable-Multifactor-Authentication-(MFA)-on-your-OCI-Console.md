@@ -6,11 +6,10 @@ Oracle ensures security of cloud infrastructure and operations, such as cloud op
 
 Please note: 
 
-- The Security Policy for OCI Console sign-on policy is activated by default and preconfigured with Oracle security best practices.  To find out which tenancy type you have, see Determining the Tenancy Type.
+- The Security Policy for OCI Console sign-on policy is activated by default and preconfigured with Oracle security best practices.  To find out which tenancy type you have, see [Determining the Tenancy Type](https://docs.oracle.com/en-us/iaas/Content/Security/Reference/determining_the_tenancy_type.htm).
 - The "Security Policy for OCI Console" sign-on policy only affects access to the OCI Console.
 - After the policy is activated, all local users must use MFA to sign in to the Console. Users who don't log in to the Console will not be affected by this policy
 - [Documentation for IAM security policies](https://docs.oracle.com/en-us/iaas/Content/Security/Reference/iam_security_topic-IAM_MFA.htm)
-- [In addition, for securing Oracle workloads on OCI with MFA](https://docs.oracle.com/en-us/iaas/Content/Identity/Tasks/usingmfa.htm)
 
 Here’s a short video to secure your console using MFA:  
 
@@ -22,7 +21,7 @@ Information on our FREE Webinar on November 2nd coming soon!
 MFA on Applications
 Once the OCI console is secure, we also recommend that you enable MFA for any applications you may be running in your console.
 
-- To [secure your applications using MFA](https://www.ateam-oracle.com/post/securing-oracle-fusion-cloud-applications-with-multifactor-authentication-mfa#:~:text=MFA%20Configuration&text=Login%20to%20the%20OCI%20Console%20with%20the%20new%20domain%20and,as%20factors%20for%20this%20example)
+- [To secure your applications using MFA](https://www.ateam-oracle.com/post/securing-oracle-fusion-cloud-applications-with-multifactor-authentication-mfa#:~:text=MFA%20Configuration&text=Login%20to%20the%20OCI%20Console%20with%20the%20new%20domain%20and,as%20factors%20for%20this%20example)
 - [Add Multi-Factor Authentication to applications in 3 easy steps](https://blogs.oracle.com/cloudsecurity/post/add-multi-factor-authentication-to-applications-in-3-easy-steps)
 
 
