@@ -9,8 +9,8 @@ Please note:
 - The Security Policy for OCI Console sign-on policy is activated by default and preconfigured with Oracle security best practices.  To find out which tenancy type you have, see Determining the Tenancy Type.
 - The "Security Policy for OCI Console" sign-on policy only affects access to the OCI Console.
 - After the policy is activated, all local users must use MFA to sign in to the Console. Users who don't log in to the Console will not be affected by this policy
-- Documentation for IAM security policies : https://docs.oracle.com/en-us/iaas/Content/Security/Reference/iam_security_topic-IAM_MFA.htm
-- In addition, for securing Oracle workloads on OCI with MFA please also see:  https://docs.oracle.com/en-us/iaas/Content/Identity/Tasks/usingmfa.htm
+- [Documentation for IAM security policies](https://docs.oracle.com/en-us/iaas/Content/Security/Reference/iam_security_topic-IAM_MFA.htm)
+- [In addition, for securing Oracle workloads on OCI with MFA](https://docs.oracle.com/en-us/iaas/Content/Identity/Tasks/usingmfa.htm)
 
 Here’s a short video to secure your console using MFA:  
 
