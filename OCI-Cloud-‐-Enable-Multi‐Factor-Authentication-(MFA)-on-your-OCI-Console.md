@@ -14,7 +14,7 @@ Please note:
 
 Here’s a short video to secure your console using MFA:  
 
-https://www.youtube.com/watch?v=eSDBlzGYYjo 
+https://www.youtube.com/watch?v=eSDBlzGYYjo
 
 Information on our FREE Webinar on November 2nd coming soon!
 
