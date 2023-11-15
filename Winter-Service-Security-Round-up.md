@@ -10,6 +10,10 @@ We have a joint responsibility for maintaining security on OCI and as you may ha
 - [Oracle further reduces your attack surface by requiring multifactor authentication at cloud sign-in](https://blogs.oracle.com/cloudsecurity/post/oracle-multifactor-authentication-cloud-signin)]
 - [Guided video on Activating Multifactor Authentication](https://www.youtube.com/watch?v=ZBwYSY_Ilj4)
 
+
+ 
+
+
 ## OCI Security Health Check - Self Service
 
 We have created a self-service security health check, based on the CIS Benchmark, to help you maintain a good security posture.  
