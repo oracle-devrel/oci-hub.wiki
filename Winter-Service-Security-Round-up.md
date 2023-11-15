@@ -6,7 +6,9 @@ This month, we are happy to share a complete list featuring a variety of Securit
 
 We have a joint responsibility for maintaining security on OCI and as you may have seen recently, MFA will be enabled on all OCI subscription consoles. Multifactor Authentication (MFA) is a method of authentication that requires the use of more than one factor to verify a user’s identity to access the OCI Console. This is a reminder to ensure you have correctly set up MFA for your account.
   
-[Enable Multifactor Authentication (MFA) on your OCI Console](https://github.com/oracle-devrel/oci-hub/wiki/OCI-Cloud-%E2%80%90-Enable-Multifactor-Authentication-(MFA)-on-your-OCI-Console)
+- [Enable Multifactor Authentication (MFA) on your OCI Console](https://github.com/oracle-devrel/oci-hub/wiki/OCI-Cloud-%E2%80%90-Enable-Multifactor-Authentication-(MFA)-on-your-OCI-Console)
+- [Oracle further reduces your attack surface by requiring multifactor authentication at cloud sign-in](https://blogs.oracle.com/cloudsecurity/post/oracle-multifactor-authentication-cloud-signin)]
+- [Guided video on Activating Multifactor Authentication](https://www.youtube.com/watch?v=ZBwYSY_Ilj4)
 
 ## OCI Security Health Check - Self Service
 
