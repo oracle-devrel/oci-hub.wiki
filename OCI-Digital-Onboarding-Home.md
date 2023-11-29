@@ -1,4 +1,4 @@
-https://github.com/oracle-devrel/oci-hub/assets/507743/58793ff8-f66f-4faf-a545-f7bd7554bd3f
+[![Welcome video message](https://github.com/oracle-devrel/oci-hub/assets/507743/43d691dc-4432-4841-8952-57621f5f2dcf)](https://youtu.be/VRg89oHPap8)
 
 ## Welcome to your Oracle Cloud Journey!
 Welcome to your Oracle Cloud journey! Allow us to offer you some guidance to help ease you into the OCI experience and make things as smooth and seamless as possible for you.
