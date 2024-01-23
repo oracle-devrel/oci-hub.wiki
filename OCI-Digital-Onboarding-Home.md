@@ -4,11 +4,8 @@
 Welcome to your Oracle Cloud journey! Allow us to offer you some guidance to help ease you into the OCI experience and make things as smooth and seamless as possible for you.
 
 ### Live Interactive Sessions
-- **Kick off your Oracle Cloud Journey - Part 1**
-Hands-on labs will cover an introduction to Oracle Cloud Infrastructure (OCI) Core Services, including virtual cloud networks (VCN), compute and storage services. We will also assist you in this session taking some of the aspects you have learnt and applying them to your live tenancy. [Register here](https://www.oracle.com/emea/cloud/events/cloud-coaching/#featured-event)
-
-- **Kick off your Oracle Cloud Journey - Part 2**
-Hands-on labs will cover Virtual Cloud Networks (VCN), Autonomous Database (including some basic recommended security information), and time permitting, Oracle Kubernetes Engine (OKE). [Register here](https://www.oracle.com/emea/cloud/events/cloud-coaching/#featured-event)
+- **Kick off your Oracle Cloud Journey**
+Hands-on labs will cover an introduction to Oracle Cloud Infrastructure (OCI) Core Services, including virtual cloud networks (VCN), compute and storage services. We will also assist you in this session taking some of the aspects you have learnt and applying them to your live tenancy. [Register here](https://go.oracle.com/LP=137300?elqCampaignId=468215)
 
 - **Free Weekly Cloud Coaching Clinics**: Attend our technical live demos and hands-on sessions. Visit the [link](https://www.oracle.com/emea/cloud/events/cloud-coaching/?elq_mid=0&cmid=#coaching) for details and schedule.
 
