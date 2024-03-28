@@ -29,5 +29,5 @@ Once the OCI console is secure, we also recommend that you enable MFA for any ap
 Join our Slack Community
 
 - Join the dedicated Slack channel to be part of the conversation and raise your questions to our Experts.
-- Access the Slack Cloud Coaching Events Workspace following this link: https://bit.ly/SlackCloudCoachingEvents
+- Access the Slack Cloud Coaching Events Workspace following this link: https://bit.ly/OCI-community-slack
 - Be engaged with the Community
