@@ -1,5 +1,7 @@
 This month, we are happy to share our Tenancy Guide featuring a variety of Security & Management must-haves for your OCI Tenancy, including our Quick Security Health Check.
 
+------
+
 ## OCI Security Health Check - Self Service
 We have created a self-service security health check, based on the CIS Benchmark, to help you maintain a good security posture.
 This CIS Benchmark is the product of a community consensus process and consists of secure configuration guidelines developed specifically for Oracle Cloud Infrastructure.
@@ -14,6 +16,7 @@ It is recommended that, as a cloud administrator, you review your OCI Dashboard 
  
 ## Account Review for Paid Subscriptions
 All OCI administrators should review their cloud environment, and this [tutorial](https://youtu.be/uxh9SBTVD6g?si=TGyeo1SSYYTeEZKW) plays a key role in assisting with that process. For the best experience, we recommend that your logged into your cloud tenancy while following along. A few key takeaways include:
+
 •	**Key Metrics to Monitor**: Understand which performance indicators are critical for assessing your OCI environments health.
 
 •	**Security Configuration Checks**: Learn how to review and update security settings to protect your cloud tenancy.
@@ -27,7 +30,7 @@ To keep your costs in check, it is essential to monitor your usage. Head to our 
 
 [Managing Costs](https://www.oracle.com/emea/cloud/architecture-center/oci-in-5/?source=:em:nw:mt::::RC_WWSA210412P00047:RO10_cost_mgmt_LF#costs)
 
-## CMOS
+## My Oracle Cloud Suport Portal (CMOS)
 At the end of 2024, Oracle launched the new **My Oracle Cloud Support Portal**. ensure you're aware of the important changes and new features to this portal, we have included this link as a recap for you and your tenancy users.  Here you will find the **‘How To’** learning paths on how to navigate the portal, including updates to the login process.
 
 ['How To' MyLearn Series for My Oracle Cloud Support Portal](https://mylearn.oracle.com/ou/story/mos)	
@@ -38,6 +41,7 @@ Landing zones provide a secure and compliant environment for deploying workloads
 Think of landing zones as your foundation, providing the necessary building blocks to manage and scale your cloud infrastructure effectively.  Below you will find a link to the recording of our Cloud Coaching Event on OCI Onboarding with Landing Zones for more information.
 
 Check out this link https://www.youtube.com/watch?v=msLl1Uyy7zI 
+
 (Full length Recording of OCI Onboarding with Landing Zones 1 hour)
 
 ## Join our Slack Community
