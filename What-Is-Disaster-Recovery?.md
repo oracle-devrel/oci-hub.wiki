@@ -16,9 +16,11 @@ If you’re new to disaster recovery, this guide is a great starting point. It t
 
 ## Developer Coaching – OCI Full Stack Disaster Recovery
 This recorded Developer Coaching session introduces the latest enhancements for OCI Full Stack Disaster Recovery. 
-•	Duration: 50 minutes
-•	Available on YouTube
+
 [Introducing New Enhancements for OCI Full Stack Disaster Recovery](https://youtu.be/44_Nr4RPRoA?si=11vt8cnGEmwgJb-q)
+
+- Duration: 50 minutes
+- Available on YouTube
 
 ## Oracle Help Centre - Full Stack Disaster Recovery 
 For more detailed guidance, visit the [Oracle Help Centre](https://docs.oracle.com/en-us/iaas/disaster-recovery/) to learn about Full Stack Disaster Recovery. Here you will find more information on disaster recovery management, ensuring you have the tools to protect your critical systems.
