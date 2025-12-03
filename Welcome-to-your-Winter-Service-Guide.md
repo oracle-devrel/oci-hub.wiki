@@ -1,5 +1,3 @@
-# Welcome to your Winter Service Guide
-
 As we come to the end of 2025, we wanted to share an updated Winter Service Guide featuring Security & Management must-haves for your OCI Tenancy.
  
 ## Security Resources on OCI DigiHUB:
