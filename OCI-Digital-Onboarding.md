@@ -10,7 +10,7 @@ Hands-on labs will cover an introduction to Oracle Cloud Infrastructure (OCI) Co
 - **Free Weekly Cloud Coaching Clinics**: Attend our technical live demos and hands-on sessions. Visit the [link](https://www.oracle.com/emea/cloud/events/cloud-coaching/?elq_mid=0&cmid=#coaching) for details and schedule.
 
 ### Self-Service Learning Paths
-If you prefer to learn at your own pace, we have the perfect solution for you: **DevGym**! DevGym is a platform where you can train yourself on OCI through easy-to-follow "workouts." After each workout, test your knowledge with quizzes and earn cool badges to showcase your achievements on social media.
+If you prefer to learn at your own pace, we have the perfect solution for you: **OCI DigiHUB**.  OCI DigiHUB MyLearn is a on demand self-service digital hub where you can learn the basics on OCI through easy-to-follow learning paths.  Or follow along with the Developer Coaching Onboarding session covering Landing Zones for more details.
 
 - **Oracle Cloud Onboarding**: Discover OCI DigiHUB – your FREE on-demand learning hub. We’ll guide you through our three Learning Paths, covering the key aspects of OCI and Tenancy Management.  Complete the Learning Paths and earn your OCI DigiHUB Badges, which you can share with your peers and colleagues. [Access it here](https://mylearn.oracle.com/api/activation/subscription/b8101b96-22d5-4f05-ae8c-19f92295266f?destination=https://mylearn.oracle.com/ou/story/144011)
 
@@ -20,6 +20,10 @@ If you prefer to learn at your own pace, we have the perfect solution for you: *
 In addition to the guided tracks mentioned above, we highly recommend exploring our **OCI-in-5** library, which offers bite-size video tutorials. Whether you're new to Oracle Cloud or need a quick refresher, this library is the perfect place for you! Make sure to bookmark it as the library is regularly updated. [Access the library](https://www.oracle.com/emea/cloud/architecture-center/oci-in-5/)
 
 #### Support Resources
-We specifically want to draw your attention to the **Support ‘How To’ Series** on My Learn.  As you ramp up your environment, you may need a helping hand. Learn how to work effectively with My Oracle Cloud Support by reviewing the dedicated page, [Access support tutorials](https://mylearn.oracle.com/ou/story/mos)
+We specifically want to draw your attention to the Support ‘How To’ Series on My Learn.  As you ramp up your environment, you may need a helping hand. Learn how to work effectively with My Oracle Cloud Support by reviewing the dedicated page, [Access support tutorials](https://mylearn.oracle.com/api/activation/subscription/b8101b96-22d5-4f05-ae8c-19f92295266f?destination=https://mylearn.oracle.com/ou/story/144011) on OCI DigiHUB Support Resources. 
+
+**Join Our OCI Developer Coaching Community**
+
+You can also join the [OCI Developer Coaching Slack Community](https://developercoachingoci.slack.com/).  Here you will find regular updates on events, and you can reach out to a wider community for tips and help during your OCI Journey.
 
 > Now that we have shared a variety of insights with you, we bid you welcome once more and wish you a fun and productive Oracle Cloud journey! Thank you for choosing Oracle Cloud, and please feel free to contact us if you have any questions at all.
