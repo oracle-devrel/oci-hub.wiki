@@ -19,10 +19,10 @@ If you prefer to learn at your own pace, we have the perfect solution for you: *
 ### OCI-in-5 Library
 In addition to the guided tracks mentioned above, we highly recommend exploring our **OCI-in-5** library, which offers bite-size video tutorials. Whether you're new to Oracle Cloud or need a quick refresher, this library is the perfect place for you! Make sure to bookmark it as the library is regularly updated. [Access the library](https://www.oracle.com/emea/cloud/architecture-center/oci-in-5/)
 
-#### Support Resources
+### Support Resources
 We specifically want to draw your attention to the Support ‘How To’ Series on My Learn.  As you ramp up your environment, you may need a helping hand. Learn how to work effectively with My Oracle Cloud Support by reviewing the dedicated page, [Access support tutorials](https://mylearn.oracle.com/api/activation/subscription/b8101b96-22d5-4f05-ae8c-19f92295266f?destination=https://mylearn.oracle.com/ou/story/144011) on OCI DigiHUB Support Resources. 
 
-**Join Our OCI Developer Coaching Community**
+### Join Our OCI Developer Coaching Community
 
 You can also join the [OCI Developer Coaching Slack Community](https://developercoachingoci.slack.com/).  Here you will find regular updates on events, and you can reach out to a wider community for tips and help during your OCI Journey.
 
